@@ -1,0 +1,15 @@
+2026-12-25 08:00:01.120 INFO  [SystemInit] Iniciando serviço principal (v2.4.1) na porta 8080
+2026-12-25 08:00:02.455 INFO  [Database] Conexão estabelecida com o banco principal (host=10.0.0.12, latency=4ms)
+2026-12-25 08:01:15.890 INFO  [Auth] Login bem-sucedido | user="admin" | ip="192.168.1.45" | session_id="sess_98a7f6"
+2026-12-25 08:03:42.012 WARN  [RateLimit] Limite de requisições próximo do máximo | ip="203.0.113.19" | req_count=95/100
+2026-12-25 08:04:10.334 ERROR [Auth] Falha de autenticação (senha inválida) | user="root" | ip="185.220.101.4" | attempt=1
+2026-12-25 08:04:12.110 ERROR [Auth] Falha de autenticação (senha inválida) | user="root" | ip="185.220.101.4" | attempt=2
+2026-12-25 08:04:13.998 ERROR [Auth] Falha de autenticação (senha inválida) | user="root" | ip="185.220.101.4" | attempt=3
+2026-12-25 08:04:14.005 WARN  [Firewall] IP bloqueado temporariamente por força bruta | ip="185.220.101.4" | duration="3600s"
+2026-12-25 08:10:05.671 INFO  [API] GET /api/v1/users/profile 200 OK | user="carlos.silva" | duration=23ms
+2026-12-25 08:12:30.402 DEBUG [Cache] Cache miss para a chave "user_prefs_442" - buscando no banco de dados
+2026-12-25 08:15:47.119 ERROR [PaymentGateway] Timeout ao processar transação | tx_id="TX-99481" | timeout=5000ms
+2026-12-25 08:15:47.125 CRITICAL [WorkerPool] Thread worker-04 encerrada inesperadamente (exit code 137 - OutOfMemory)
+2026-12-25 08:16:00.000 INFO  [WorkerPool] Reiniciando worker-04 automaticamente...
+2026-12-25 08:20:11.540 WARN  [DiskMonitor] Uso de disco em /var/log atingiu 84% (42GB/50GB)
+2026-12-25 08:25:03.812 INFO  [Auth] Logout realizado | user="admin" | session_id="sess_98a7f6"
